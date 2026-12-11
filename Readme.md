@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th colspan=2 align="center">DS3231 GUI</th>
+    <th colspan=3 align="center">RTC DS3231 GUI</th>
   </tr>
   <tr>
     <td>
@@ -32,13 +32,35 @@
       </table>
     </td>
     <td align="center">
-      GUI program to setup hardware RTC module on DS3231 chip.
+      Setup real-time clock module on DS3231 chip.
+    </td>
+    <td>
+      <table>
+        <tr>
+          <th>Input</th>
+          <th>Output</th>
+        </tr>
+        <tr>
+          <td>
+            device
+          </td>
+          <td>
+            display
+          </td>
+        </tr>
+        <tr>
+          <td>
+            display
+          </td>
+          <td>
+            device
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
 
-
-## RTC DS3231 GUI
 
 Editable state of [DS3231 real-time clock][ds3231_images].
 
